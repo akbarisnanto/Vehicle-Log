@@ -10,13 +10,13 @@ bisa punya banyak kendaraan. Seluruh aplikasi adalah satu file Python
 kecil seperti STB Armbian dengan RAM sekitar 20 MB.
 
 <p>
-  <img src="screenshots/dashboard.png" alt="Dasbor Vehicle Log" width="240">
-  <img src="screenshots/pengingat.png" alt="Pengingat dengan progress bar" width="240">
-  <img src="screenshots/laporan.png" alt="Laporan dan statistik" width="240">
+  <img src="screenshots/dashboard.svg" alt="Dasbor Vehicle Log" width="240">
+  <img src="screenshots/pengingat.svg" alt="Pengingat dengan progress bar" width="240">
+  <img src="screenshots/laporan.svg" alt="Laporan dan statistik" width="240">
 </p>
 <p>
-  <img src="screenshots/tambah-aktivitas.png" alt="Tambah aktivitas" width="240">
-  <img src="screenshots/form-bensin.png" alt="Form isi bensin" width="240">
+  <img src="screenshots/tambah-aktivitas.svg" alt="Tambah aktivitas" width="240">
+  <img src="screenshots/form-bensin.svg" alt="Form isi bensin" width="240">
 </p>
 
 ## Fitur
