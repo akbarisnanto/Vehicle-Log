@@ -1,0 +1,11 @@
+services:
+  vehiclelog:
+    build: .
+    image: vehiclelog:local
+    container_name: vehiclelog
+    restart: unless-stopped
+    ports:
+      - "8090:8090"
+    volumes:
+      - ./data:/data
+    mem_limit: 128m
