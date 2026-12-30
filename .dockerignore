@@ -1,0 +1,13 @@
+.git
+.gitignore
+data/
+__pycache__/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.pyc
+.env
+screenshots/
+*.xlsx
+*.pdf

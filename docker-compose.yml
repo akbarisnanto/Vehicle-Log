@@ -5,7 +5,16 @@ services:
     container_name: vehiclelog
     restart: unless-stopped
     ports:
-      - "8090:8090"
+      - "${VEHICLE_LOG_PORT:-8090}:8090"
     volumes:
       - ./data:/data
+    environment:
+      - PORT=8090
+      - DB_PATH=/data/vehiclelog.db
     mem_limit: 128m
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8090/login', timeout=4)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3

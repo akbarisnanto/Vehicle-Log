@@ -1,4 +1,17 @@
+# Data dan database
 data/
-__pycache__/
 *.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
 *.pyc
+
+# Konfigurasi lokal
+.env
+
+# Hasil ekspor/backup
+*.xlsx
+*.pdf
